@@ -19,5 +19,9 @@ dotnet run --configuration Release ( run the application locally)
 
 docker build 
 
+![image](https://github.com/user-attachments/assets/26d27838-0372-4b6b-abaa-360016d035bd)
+
+
+
 
 
