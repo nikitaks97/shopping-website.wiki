@@ -21,7 +21,8 @@ docker build
 
 ![image](https://github.com/user-attachments/assets/26d27838-0372-4b6b-abaa-360016d035bd)
 
+docker run
 
-
+![image](https://github.com/user-attachments/assets/1fd7f324-3a8b-4af5-a7e6-f633214bc8b4)
 
 
